@@ -1,6 +1,4 @@
-const array1 = [1, 2, 3, 4, 5];
-const array2 = [2, 4, 6, 8];
-function prosesNumber(arr) {
+export function prosesNumber(arr) {
   const ganjil = arr.filter((num) => num % 2 === 1);
   //   console.log(ganjil);
   let num = 1;
@@ -9,7 +7,6 @@ function prosesNumber(arr) {
       num = num * ganjil[i];
     }
   }
-  console.log(num);
+  return num;
 }
-prosesNumber(array1);
-prosesNumber(array2);
+

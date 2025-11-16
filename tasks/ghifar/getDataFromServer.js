@@ -1,4 +1,4 @@
-const getDataFromServer = (status, callback) => {
+export const getDataFromServer = (status, callback) => {
   if (status) {
     setTimeout(() => {
       const products = ["product 1", "product 2", "product 3"];
@@ -10,14 +10,12 @@ const getDataFromServer = (status, callback) => {
   }
 };
 
-const processData = (data, error) => {
+export const processData = (data, error) => {
   try {
-    data.forEach((idx) => {
-      console.log(idx);
-    });
+    data.map((item) => console.log(item));
   } catch {
     console.log(error.message);
   }
 };
 
-getDataFromServer(true, processData);
+// getDataFromServer(true, processData);
